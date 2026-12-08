@@ -1045,7 +1045,9 @@
         {
           "select_last": true
         }
-      ]
+      ],
+      "ctrl-up": "menu::SelectPrevious",
+      "ctrl-down": "menu::SelectNext"
     }
   },
   {
