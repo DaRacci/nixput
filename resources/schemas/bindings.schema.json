@@ -18,6 +18,7 @@
             "agent::CycleModeSelector",
             "agent::CycleNextInlineAssist",
             "agent::CyclePreviousInlineAssist",
+            "agent::CycleResponseSpeed",
             "agent::CycleThinkingEffort",
             "agent::DismissThreadSearch",
             "agent::EditFirstQueuedMessage",
